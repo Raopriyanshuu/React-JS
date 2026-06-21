@@ -145,13 +145,13 @@ ReactJS-Learning/
 ### Clone the repository
 
 ```bash
-git clone https://github.com//your-repository.git
+git clone https://github.com/Raopriyanshuu/React-JS.git
 ```
 
 ### Navigate into the project
 
 ```bash
-cd your-repository
+cd React-JS
 ```
 
 ### Install dependencies
@@ -228,24 +228,6 @@ This repository is mainly for my personal learning. Suggestions and improvements
 
 ---
 
-## ⭐ Support
 
-If you found this repository helpful, don't forget to ⭐ star the repository.
-
----
-
-## 📬 Connect With Me
-
-GitHub: https://github.com/your-username
-
-LinkedIn: https://linkedin.com/in/your-profile
-
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
-
----
 
 ### Happy Coding! 🚀
